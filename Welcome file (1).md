@@ -25,3 +25,5 @@
 ### Bước 3: Phân biệt UI và UX
 
 Việc khóa nút Hủy đơn khi quán đã nấu và đặt tách xa nút Liên hệ hỗ trợ thuộc phạm vi UX, vì đây là quyết định về luồng nghiệp vụ và phòng ngừa thao tác nhầm cho người dùng, còn UI chỉ thể hiện trạng thái mờ và khoảng cách trực quan trên giao diện.
+
+https://www.figma.com/board/GcMKIdWjXE8vITvPmpY4GS/HN-KS26-CNTT1_IT103_Session01_Ex04.?node-id=0-1&t=1Id1gXvqZAxRGEDh-1
